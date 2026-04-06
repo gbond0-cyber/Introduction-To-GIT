@@ -34,3 +34,4 @@ void Song::displaySong() const
 	cout << setw(9) << "Artist: " << artist << endl << endl;
 	cout << right;
 }
+//hi
